@@ -1,9 +1,10 @@
 # Bram Brinkmeier
 
 Security researcher in Germany. I find security flaws in login and access-control software: OAuth, OpenID Connect, SAML and the libraries behind them.
-I use AI agents to find candidate bugs and reproduce each one myself before I report it.
+I use AI for this work, inside a kit I built and have tuned over months: scope checks, fixed rules, more than 1,000 automated tests, and an independent replay and review that try to disprove a finding before it is reported. [How I work with AI](https://brambrinkmeier.com/disprovr/)
 
 - **Six published advisories** in open-source login software, four of them high severity: Zitadel, SimpleSAMLphp and Authlib. [Details and credits](https://brambrinkmeier.com/scoreboard/#published-advisories)
+- **Writeup:** [SimpleSAMLphp, a valid signature on the wrong metadata](https://brambrinkmeier.com/writeups/simplesamlphp-mdq-ghsa-f5r3-7fq4-pmfw/)
 - **Bug bounty** as `grantzero`: every report on Intigriti, Bugcrowd and HackerOne is counted by outcome in my [track record](https://brambrinkmeier.com/scoreboard/).
 - **Disprovr benchmark:** 36 runs, six Claude models, with and without my method. All five models I could measure had a higher median with it; one gain was clearly larger than run-to-run noise. [Results and method](https://brambrinkmeier.com/disprovr/)
 - Intigriti challenge 1026: my [Halloween Store write-up](https://brambrinkmeier.com/writeups/halloween-store-intigriti-1026/) was one of three write-up winners.
