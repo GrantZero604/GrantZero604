@@ -1,7 +1,7 @@
 # Bram Brinkmeier
 
 Security researcher in Germany. I find security flaws in login and access-control software: OAuth, OpenID Connect, SAML and the libraries behind them.
-I use AI for this work, inside a kit I built and have tuned over months: scope checks, fixed rules, more than 1,000 automated tests, and an independent replay and review that try to disprove a finding before it is reported. [How I work with AI](https://brambrinkmeier.com/disprovr/)
+AI makes me faster, and I built the system it runs in. My kit has taken months of tuning: scope checks, fixed rules, more than 1,000 automated tests, and an independent replay and review that try to disprove a finding before it is reported. [How I work with AI](https://brambrinkmeier.com/disprovr/)
 
 - **Six published advisories** in open-source login software, four of them high severity: Zitadel, SimpleSAMLphp and Authlib. [Details and credits](https://brambrinkmeier.com/scoreboard/#published-advisories)
 - **Writeup:** [SimpleSAMLphp, a valid signature on the wrong metadata](https://brambrinkmeier.com/writeups/simplesamlphp-mdq-ghsa-f5r3-7fq4-pmfw/)
